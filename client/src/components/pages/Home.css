@@ -1,0 +1,25 @@
+/* .home-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin-left: 60px;
+    margin-top: 40px;
+}
+
+
+
+/* Main Home Container */
+/* .home-container {
+  margin-left: 245px;
+  width: calc(100% - 245px);
+  min-height: calc(100vh - 60px);
+  padding: 35px 40px;
+  box-sizing: border-box;
+  background: #f7f9fe;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
